@@ -1,43 +1,42 @@
-# Luma for Android
+# MovieHub for Android
 
-**[Download Luma 1.3.0 APK](https://github.com/printmarks0104-beep/Luma-Releases/raw/refs/heads/main/apk/Luma-1.3.0.apk)** · 10.5 MiB · Android 8.0+ · Phones and Android TV
+**[Download MovieHub 2.1.0 APK](https://github.com/printmarks0104-beep/Luma-Releases/raw/refs/heads/main/apk/MovieHub-2.1.0.apk)** · 10.7 MiB · Android 8.0 or later
 
 Developed by MJ Ranuda · PrintMarks
 
-[Release notes](notes/1.3.0.md) · [APK checksum](checksums/Luma-1.3.0.apk.sha256) · [Release history](https://github.com/printmarks0104-beep/Luma-Releases/releases)
+MovieHub is the new name for Luma. Open **MaxStream → AI drama** to choose a series and an episode. Dailymotion opens inside MovieHub. Tap Play on its watch page if needed.
 
-## Install
+[Release notes](notes/2.1.0.md) · [APK checksum](checksums/MovieHub-2.1.0.apk.sha256)
 
-1. Open the APK link on your Android device and download the file.
-2. Open the downloaded APK and follow Android’s installation prompts.
-3. Open **Settings → Theme** in Luma to choose your preferred appearance.
+## Install or update
 
-**Previous QA users** need a one-time reinstall because the public signing key is different. Record favorites and save playlist links first. Removing the QA app erases local data, including history. Public builds will use the same release key for future updates.
+1. Download the APK using the link above.
+2. Open the file and follow Android’s installation prompts. Select **Update** if you have an earlier public Luma build.
+3. Look for **MovieHub** on your home screen. Your theme, favorites and history stay with the same Android package during an in-place update.
 
-GitHub’s automatic ZIP and tar.gz archives are repository snapshots. Choose the **.apk** file to install Luma.
+Early QA versions used a different signing key. If Android reports a signature conflict, save any playlist links or favorites before removing the old app. Uninstalling clears local app data.
 
-## Verify the download
+## Verify the APK
 
-In PowerShell, run this command in your download folder and compare the result with the [published checksum](checksums/Luma-1.3.0.apk.sha256).
+Compare the file hash with the [published checksum](checksums/MovieHub-2.1.0.apk.sha256). In PowerShell, run this command from the download folder.
 
-```powershell
-(Get-FileHash -Algorithm SHA256 .\Luma-1.3.0.apk).Hash
-```
+~~~powershell
+(Get-FileHash -Algorithm SHA256 .\MovieHub-2.1.0.apk).Hash
+~~~
 
 | Build information | Value |
 | --- | --- |
 | Application ID | `ph.printmarks.luma` |
-| Version | 1.3.0 (4) |
-| APK size | 10,976,159 bytes |
-| Release certificate SHA-256 | `bcdcf65d7bb363f483ad5f10a4cd2f140fe0fc0062eca54f9325971604a28604` |
-
-If the file hash differs, discard the download. The certificate fingerprint identifies the signer and differs from the APK checksum.
+| Version | 2.1.0 (11) |
+| APK size | 11,231,101 bytes |
+| Signing certificate SHA-256 | `bcdcf65d7bb363f483ad5f10a4cd2f140fe0fc0062eca54f9325971604a28604` |
 
 ## Build history
 
-| Version | Channel | Details |
-| --- | --- | --- |
-| 1.3.0 | Public | [First release signed with the long-term key](notes/1.3.0.md) |
-| 1.3.0 QA | Superseded test build | [Historical record](notes/1.3.0-QA.md) |
+| Version | Details |
+| --- | --- |
+| 2.1.0 | [MovieHub and Dailymotion series](notes/2.1.0.md) |
+| 1.3.0 | [First Luma release with the long-term key](notes/1.3.0.md) |
+| 1.3.0 QA | [Historical test build](notes/1.3.0-QA.md) |
 
-Streaming availability varies by publisher and region. The source project and signing credentials are kept separately.
+Playback and ad availability depend on the publisher, network, region and Android System WebView version. Videos are hosted by their respective providers.
